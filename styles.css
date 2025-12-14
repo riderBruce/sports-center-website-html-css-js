@@ -1,0 +1,396 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image: linear-gradient(
+    to bottom,
+    white,
+    rgb(247, 231, 225),
+    white
+  );
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+}
+p {
+  line-height: 1.6;
+}
+#wrapper {
+  width: 80%;
+  margin: 1em auto;
+  padding-bottom: 1em;
+
+  display: grid;
+  grid-template:
+    "header" 80px
+    "nav" auto
+    "main" auto
+    "footer" auto;
+  background-color: white;
+  box-shadow: 2px 2px 5px gray;
+}
+header {
+  grid-area: header;
+  background-color: black;
+  color: rgb(57, 18, 3);
+}
+header h1 {
+  margin: 0;
+  padding: 0 2em;
+  line-height: 80px;
+  background-image: url(images/overview.webp);
+  background-position: left;
+  text-shadow: 2px 2px 5px pink;
+}
+
+nav {
+  grid-area: nav;
+  background-color: rgb(242, 188, 117);
+}
+nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+nav a {
+  display: block;
+  line-height: 60px;
+  text-decoration: none;
+  color: rgb(43, 6, 6);
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0.5em 0.7em;
+  padding: 0.2em;
+}
+
+nav a:hover {
+  color: red;
+}
+
+#clock {
+  line-height: 60px;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0.5em 0.7em;
+  padding: 0.2em;
+  letter-spacing: 2px;
+  color: #c0690c;
+}
+
+main {
+  grid-area: main;
+  padding: 1em;
+}
+main h1 {
+  text-align: center;
+  padding: 1.6em;
+  text-shadow: 0 0 5px gray;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+#addTaskBtn {
+  padding: 10px 15px;
+  border: none;
+  background-color: #a76a28;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  transition: background 0.3s;
+}
+
+#addTaskBtn:hover {
+  background-color: #885f21;
+}
+
+#taskList {
+  list-style-type: none;
+  padding: 0;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+section {
+  margin-bottom: 2em;
+}
+main h2 {
+  text-shadow: 2px 2px 2px gray;
+}
+article {
+  margin-bottom: 2em;
+}
+
+main h3 {
+  margin: 1em 0.5em;
+  color: rgb(28, 0, 0);
+}
+main figure {
+  margin: 0;
+}
+main figure img {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
+  border: 1px solid transparent;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.2);
+}
+main figure img:hover {
+  opacity: 0.7;
+}
+main figure figcaption {
+  font-size: 0.8em;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+main blockquote {
+  background-color: #f9f5f0;
+  border-left: 4px solid #f3dccb;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  margin: 2em auto;
+  padding: 0.8em 1em;
+  font-style: italic;
+}
+
+main p span {
+  font-size: 1em;
+  font-weight: bold;
+}
+main ol li {
+  font-size: 1em;
+  line-height: 1.6;
+}
+main ol li strong {
+  font-size: 1.2em;
+}
+
+/* Gagan part */
+.exercise-container {
+  background-color: white;
+  padding: 18px;
+  border-left: 5px solid red;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 12px lightgray;
+}
+.exercise-container ul {
+  background-color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px lightgray;
+}
+.exercise-container ul li {
+  padding: 8px 0;
+  font-size: 16px;
+}
+.exercise-container hr {
+  margin: 40px 0;
+  border: none;
+  border-top: 2px solid gray;
+}
+.safety-box {
+  background-color: lightyellow;
+  border-left: 6px solid gold;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px lightgray;
+}
+
+/* Gagan part */
+
+iframe {
+  width: 80%;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+table {
+  width: 90%;
+  margin: 1.5em auto;
+  border-collapse: collapse;
+  background-color: #fffaf4;
+}
+
+table caption {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 0.5em;
+  color: #5a2d0c;
+}
+
+th,
+td {
+  border: 1px solid #d8c4a5;
+  padding: 10px;
+  text-align: left;
+  font-size: 1em;
+}
+
+th {
+  background-color: #f3e2c6;
+  color: #3a1805;
+}
+
+tr:nth-child(even) {
+  background-color: #faf3e8;
+}
+
+tr:hover {
+  background-color: #f5e7d3;
+}
+
+form {
+  width: 90%;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 1em;
+  background-color: #d8a76d;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-radius: 15px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8em;
+}
+.form-row label {
+  flex: 2;
+}
+.input-box {
+  flex: 8;
+  outline: none;
+  border: 1px solid #ccc;
+  /* transition: border-color 0.3s ease; */
+}
+.input-box:focus {
+  border: #cc5500;
+  /* box-shadow: 0 0 3px rgba(204, 85, 0, 0.4) */
+}
+.buttons {
+  justify-content: center;
+  gap: 2em;
+}
+.buttons .button {
+  max-width: 300px;
+  width: 10em;
+  padding: 0.4em;
+  border-radius: 5px;
+  border: none;
+  background-color: #cc5500;
+  color: white;
+  cursor: pointer;
+}
+.buttons .button:hover {
+  background-color: #991f00;
+}
+
+footer {
+  grid-area: footer;
+  font-size: 0.8em;
+}
+footer h3 {
+  margin: 1em;
+}
+footer li {
+  list-style-type: square;
+}
+footer li a {
+  color: cornflowerblue;
+}
+footer li a:hover {
+  color: #d8a76d;
+}
+footer p {
+  text-align: center;
+  font-style: italic;
+}
+
+@media screen and (max-width: 1024px) {
+  #wrapper {
+    grid-template:
+      "header header" 80px
+      "nav main" auto
+      "footer footer" auto
+      / 200px 1fr;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #wrapper {
+    grid-template:
+      "header"
+      "nav"
+      "main"
+      "footer";
+    width: 100%;
+  }
+  nav ul {
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* flex-wrap: wrap; */
+    margin: 0;
+    justify-content: center;
+  }
+  nav a {
+    margin: 5px;
+  }
+  main figure img {
+    width: 100%;
+    max-width: 100%;
+  }
+  table {
+    width: 100%;
+  }
+}
